@@ -1,0 +1,1 @@
+"""Local GGUF desktop assistant."""

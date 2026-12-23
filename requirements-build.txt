@@ -1,0 +1,3 @@
+# Install using nlp_env. This does not replace the installed GPU llama.cpp build.
+PyInstaller>=6.12,<7
+pyinstaller-hooks-contrib>=2025.1
